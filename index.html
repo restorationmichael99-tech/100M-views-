@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100M Views: How to Make Shorts So Good People Can't Scroll Away</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Animations & Effects */
+        .gradient-text {
+            background: linear-gradient(to right, #dc2626, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cta-button {
+            background-color: #dc2626;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .cta-button:hover {
+            background-color: #b91c1c;
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(220, 38, 38, 0.2);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+
+        .card-3d {
+            transition: transform 0.5s ease;
+            transform-style: preserve-3d;
+        }
+
+        .card-3d:hover {
+            transform: rotateY(10deg) rotateX(5deg);
+        }
+
+        .bg-blur-red {
+            background: radial-gradient(circle, rgba(220, 38, 38, 0.1) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center">
+                    <i data-lucide="youtube" class="text-white w-5 h-5"></i>
+                </div>
+                <span class="font-display font-bold text-xl tracking-tight">100M Views</span>
+            </div>
+            <a href="https://selfany.com/100MViews" target="_blank" class="hidden sm:block text-sm font-semibold bg-slate-900 text-white px-6 py-2 rounded-full hover:bg-slate-800 transition-colors">
+                Get Ebook
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section (The Hook) -->
+    <header class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden bg-white">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-full pointer-events-none">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-blur-red rounded-full blur-3xl opacity-50"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-orange-50 rounded-full blur-3xl opacity-50"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-left">
+                    <span class="inline-block px-4 py-1.5 mb-6 text-sm font-bold tracking-widest text-red-600 uppercase bg-red-50 rounded-full">
+                        Attention: Aspiring Creators & Marketers
+                    </span>
+                    <h1 class="font-display text-5xl md:text-7xl font-extrabold mb-6 leading-[1.1] tracking-tight">
+                        How to Make Shorts So Good People <br />
+                        <span class="gradient-text">Can't Scroll Away</span>
+                    </h1>
+                    <p class="max-w-xl text-lg md:text-xl text-slate-600 mb-10 leading-relaxed">
+                        Stop guessing. Start growing. The exact blueprint used to generate 1 Billion+ views across 35+ channels is finally here.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-start gap-4">
+                        <a href="https://selfany.com/100MViews" target="_blank" class="cta-button flex items-center gap-2 px-8 py-4 text-white font-bold rounded-full shadow-lg text-lg">
+                            Get the Ebook Now <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <div class="text-left">
+                            <p class="text-sm text-slate-400 flex items-center gap-1">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Instant Digital Download
+                            </p>
+                            <p class="text-xs text-slate-400 mt-1 ml-5">
+                                Global Access • All Currencies Accepted
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D Mockup Area -->
+                <div class="hidden lg:block relative perspective-1000">
+                    <div class="float-animation relative z-20">
+                        <div class="bg-white p-4 rounded-[2.5rem] shadow-2xl border border-slate-100 card-3d">
+                            <div class="aspect-[3/4] bg-slate-900 rounded-[2rem] overflow-hidden relative">
+                                <img src="https://picsum.photos/seed/ebook/600/800" alt="Ebook Cover" class="w-full h-full object-cover opacity-80">
+                                <div class="absolute inset-0 bg-gradient-to-t from-red-600/90 to-transparent flex flex-col justify-end p-8 text-white">
+                                    <div class="text-4xl font-black mb-2">100M</div>
+                                    <div class="text-xl font-bold opacity-90 uppercase">Views Blueprint</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Floating Stats -->
+                    <div class="absolute -top-10 -right-5 bg-white p-6 rounded-2xl shadow-xl z-30 border border-slate-100">
+                        <div class="text-red-600 font-black text-2xl">50M+</div>
+                        <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Viral Reach</div>
+                    </div>
+                    <div class="absolute -bottom-5 -left-10 bg-white p-6 rounded-2xl shadow-xl z-30 border border-slate-100">
+                        <div class="text-green-600 font-black text-2xl">85%</div>
+                        <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Swipe Ratio</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem Section (The Pain) -->
+    <section class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-display text-4xl md:text-5xl font-bold mb-8 leading-tight">
+                        Are You Tired of Posting to <br />
+                        <span class="text-red-600">Empty Rooms?</span>
+                    </h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center text-slate-400">
+                                <i data-lucide="smartphone"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">The "Ghost Town" Effect</h3>
+                                <p class="text-slate-600">You spend hours editing, but your shorts get stuck at 200 views. It feels like the algorithm is working against you.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center text-slate-400">
+                                <i data-lucide="clock"></i>
+                            </div>
+                            <div>
+                                <h3 className="font-bold text-lg mb-1">Wasted Creative Energy</h3>
+                                <p class="text-slate-600">You see others going viral with "simple" videos while your high-effort content goes nowhere. It's frustrating and exhausting.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="flex -space-x-2">
+                            <img src="https://i.pravatar.cc/100?u=1" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="https://i.pravatar.cc/100?u=2" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="https://i.pravatar.cc/100?u=3" class="w-10 h-10 rounded-full border-2 border-white">
+                        </div>
+                        <span class="text-sm font-medium text-slate-500">Join 10,000+ creators</span>
+                    </div>
+                    <blockquote class="text-xl font-medium text-slate-800 italic mb-6">
+                        "I was about to quit YouTube. My shorts were getting zero traction. Then I applied just TWO strategies from this book and my next video hit 1.2M views in 48 hours."
+                    </blockquote>
+                    <div class="font-bold">Sarah Jenkins</div>
+                    <div class="text-slate-400 text-sm">Tech Reviewer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section (The Story) -->
+    <section class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-6xl font-bold mb-6">The 1 Billion View Blueprint</h2>
+                <p class="max-w-3xl mx-auto text-lg text-slate-600">
+                    I didn't start as a viral sensation. I failed for years across 35+ niches until I cracked the code. Now, I'm handing you the keys.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-red-200 transition-colors">
+                    <div class="w-14 h-14 bg-red-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-red-200 text-white">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">1 Billion+ Views</h3>
+                    <p class="text-slate-600">Tested across 35+ different niches. This isn't theory; it's data-backed reality from the biggest channels on the platform.</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-red-200 transition-colors">
+                    <div class="w-14 h-14 bg-red-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-red-200 text-white">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">50M+ Viral Short</h3>
+                    <p class="text-slate-600">The exact breakdown of my single most successful video. Every frame, every hook, and every transition explained.</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-red-200 transition-colors">
+                    <div class="w-14 h-14 bg-red-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-red-200 text-white">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Collaborative Edge</h3>
+                    <p class="text-slate-600">How to leverage the "YouTuber Colleague" system to accelerate your growth by 10x through strategic partnerships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="max-w-2xl mb-16">
+                <h2 class="font-display text-4xl md:text-6xl font-bold mb-6">What's Inside?</h2>
+                <p class="text-slate-400 text-lg">Everything you need to master the short-form game. No fluff, just high-impact strategies.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-8 bg-white/5 rounded-3xl border border-white/10 hover:bg-white/10 transition-all perspective-1000 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-600/20 text-red-500 flex items-center justify-center mb-6 group-hover:bg-red-600 group-hover:text-white transition-all">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Swipe Ratio Masterclass</h3>
+                    <p class="text-slate-400">Make your shorts irresistible so 85%+ of viewers choose to watch instead of swipe.</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-3xl border border-white/10 hover:bg-white/10 transition-all perspective-1000 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-600/20 text-red-500 flex items-center justify-center mb-6 group-hover:bg-red-600 group-hover:text-white transition-all">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Retention Engineering</h3>
+                    <p class="text-slate-400">Keep viewers hooked. 100% retention for <45s videos and 85%+ for longer content.</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-3xl border border-white/10 hover:bg-white/10 transition-all perspective-1000 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-600/20 text-red-500 flex items-center justify-center mb-6 group-hover:bg-red-600 group-hover:text-white transition-all">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Trend Surfing</h3>
+                    <p class="text-slate-400">How to identify and ride trending songs and topics before they peak to boost your reach.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-24 bg-red-600 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center text-white">
+            <h2 class="font-display text-4xl md:text-6xl font-extrabold mb-8 leading-tight">Ready to Hit Your First <br>100 Million Views?</h2>
+            <p class="max-w-2xl mx-auto text-xl text-red-100 mb-12">
+                Join 10,000+ creators who are already using this blueprint to dominate the shorts feed. <br>
+                <span class="font-bold underline">Special $7 offer for the next 100 people!</span>
+            </p>
+            
+            <div class="bg-white p-8 md:p-12 rounded-[2rem] shadow-2xl max-w-2xl mx-auto text-slate-900 text-left">
+                <div class="flex justify-between items-center mb-8 pb-8 border-b border-slate-100">
+                    <div>
+                        <div class="text-sm font-bold text-red-600 uppercase tracking-wider mb-1">Limited Time Offer (Next 100 Spots)</div>
+                        <div class="text-3xl font-extrabold">100M Views Ebook</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-slate-400 line-through text-lg">$97</div>
+                        <div class="text-4xl font-black text-red-600">$7</div>
+                    </div>
+                </div>
+                
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center gap-3 font-medium"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i> Full 100M Views Blueprint</li>
+                    <li class="flex items-center gap-3 font-medium"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i> Viral Hook Templates (Bonus)</li>
+                    <li class="flex items-center gap-3 font-medium"><i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i> Private Creator Community Access</li>
+                </ul>
+
+                <a href="https://selfany.com/100MViews" target="_blank" class="block w-full py-5 bg-red-600 text-white text-center font-black text-xl rounded-2xl shadow-xl hover:bg-red-700 transition-all">
+                    YES! I WANT 100M VIEWS
+                </a>
+                <p class="mt-6 text-center text-sm text-slate-400 font-medium">
+                    Global Access • All Currencies Accepted • Secure Checkout
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="w-6 h-6 bg-red-600 rounded flex items-center justify-center text-white"><i data-lucide="youtube" class="w-4 h-4"></i></div>
+                <span class="font-display font-bold text-lg tracking-tight">100M Views</span>
+            </div>
+            <div class="text-sm text-slate-400">© 2026 100M Views. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
